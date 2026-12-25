@@ -1,2 +1,0 @@
-# trellomize
-python mini-project
