@@ -78,5 +78,5 @@ trellomize/
 
 Developed as a Python course mini-project:
 
-- **Mahshid Rajabi Rad** ([@mah05rad](https://github.com/mah05rad)) — User & Admin authentication (`user.py`, `manager.py`), logging system (`loguru`), and unit tests (`test.py`)
+- **Mahshid Rajabi Rad** ([@mah05rad](https://github.com/mah05rad)) — User & Admin authentication (`user.py`, `manager.py`), logging system (`loguru`), unit tests (`test.py`), and code review & debugging
 - **Parmis Miremadi** ([@ParmisMiremadi](https://github.com/ParmisMiremadi)) — Project management (`projects.py`), Kanban task system (`tasks.py`), and main CLI interaction flow (`main.py`)
