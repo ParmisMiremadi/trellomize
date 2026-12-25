@@ -17,9 +17,9 @@ class test(unittest.TestCase):
 
     def test_is_valid_password(self):
         self.assertTrue(is_valid_password("12349876"))
-        self.assertFalse(is_valid_username("fg65"))
+        self.assertFalse(is_valid_password("fg65"))
 
         
 if __name__ == "__main__":
     unittest.main()
-
+    
